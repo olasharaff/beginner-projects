@@ -1,11 +1,10 @@
 import React from 'react'
-import Todo from './project/todo/Todo'
-import Meal from './project/meal/Meal'
+import Toggle from './project/color toggle/Toggle'
 
 
 function App() {
   return (
-    <Meal/>
+    <Toggle/>
   )
 }
 
